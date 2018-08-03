@@ -5,6 +5,7 @@ Clustering is for availability on reads and writes.
 The way I would like to manage cluster is similar to [Ceph CRUSH Map](http://docs.ceph.com/docs/master/rados/operations/crush-map/) where client knows where to read or write data.
 
 All clients and server in this case must have access and knowledge of the cluster to make it works properly.
+For this, some tools like **[Raft](https://raft.github.io/)** as mentined by **@gedw99** can manage the map of the cluster.
 
 ## Clustering Strategy
 
