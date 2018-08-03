@@ -12,7 +12,7 @@ For this, some tools like **[Raft](https://raft.github.io/)** as mentined by **[
 ### Using a hash function
 Hashing the ID of the record returns a value which defines on which server to read or write the data.
 
-The benefit is that almost every servers should have the same probability of getting the values. But we lost all the serialization capabilities.
+The benefit is that almost every servers should have the same probability of getting the values.
 
 Using **[highwayhash](github.com/minio/highwayhash)** with **64** bits output hash the IDs:
 * **ID-1** gives the integer **5383765017661843673** which has a modulo of **3** equal to **2**
