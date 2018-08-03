@@ -1,7 +1,6 @@
-# Goals
+# Goal
 
 Clustering is for availability on reads and writes.
-Replication is for data protection and potentially for reads availability.
 
 The way I would like to manage cluster is similar to [Ceph CRUSH Map](http://docs.ceph.com/docs/master/rados/operations/crush-map/) where client knows where to read or write data.
 
